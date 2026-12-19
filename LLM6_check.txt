@@ -1,0 +1,19 @@
+ЛР 6  |  python main.py --check
+test_limit (test_lab6.Checks.test_limit) ... ok
+test_resume (test_lab6.Checks.test_resume) ... ok
+test_router (test_lab6.Checks.test_router) ... ok
+test_rubric (test_lab6.Checks.test_rubric) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.035s
+
+OK
+
+Проверка по сохранённым файлам
+Модель    Тестов    Балл 2/2   Повторы без ошибок
+local       20        20        15/15
+cloud       20        19        11/15
+T15 попытка 3 HTTP 429
+T16 попытка 1 HTTP 429
+T16 попытка 2 HTTP 429
+T16 попытка 3 HTTP 429

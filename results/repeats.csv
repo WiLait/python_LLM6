@@ -1,0 +1,31 @@
+﻿test_id,type,provider,model,run,latency_s,ttft_s,tokens_per_sec,in_tokens,out_tokens,cost_usd,score,error
+T01,classification,local,qwen2.5-14b-instruct,1,0.115,0.07,90.35,108.0,4.0,0.0,2,
+T01,classification,cloud,nvidia/nemotron-3-ultra-550b-a55b:free,1,11.652,11.585,2678.09,103.0,181.0,0.000248,2,
+T01,classification,local,qwen2.5-14b-instruct,2,0.079,0.039,99.43,108.0,4.0,0.0,2,
+T01,classification,cloud,nvidia/nemotron-3-ultra-550b-a55b:free,2,22.976,22.975,265000.0,103.0,265.0,0.000349,2,
+T01,classification,local,qwen2.5-14b-instruct,3,0.071,0.031,100.11,108.0,4.0,0.0,2,
+T01,classification,cloud,nvidia/nemotron-3-ultra-550b-a55b:free,3,14.705,14.688,11174.75,103.0,192.0,0.000261,2,
+T06,extraction,local,qwen2.5-14b-instruct,1,0.756,0.062,67.74,115.0,47.0,0.0,2,
+T06,extraction,cloud,nvidia/nemotron-3-ultra-550b-a55b:free,1,7.645,7.102,305.99,112.0,166.0,0.000233,2,
+T06,extraction,local,qwen2.5-14b-instruct,2,0.705,0.037,70.39,115.0,47.0,0.0,2,
+T06,extraction,cloud,nvidia/nemotron-3-ultra-550b-a55b:free,2,18.462,15.152,52.87,112.0,175.0,0.000244,2,
+T06,extraction,local,qwen2.5-14b-instruct,3,0.631,0.044,80.02,115.0,47.0,0.0,2,
+T06,extraction,cloud,nvidia/nemotron-3-ultra-550b-a55b:free,3,44.889,43.35,116.28,112.0,179.0,0.000248,2,
+T11,analysis,local,qwen2.5-14b-instruct,1,1.678,0.051,70.66,80.0,115.0,0.0,2,
+T11,analysis,cloud,nvidia/nemotron-3-ultra-550b-a55b:free,1,7.275,3.216,38.68,77.0,157.0,0.000211,2,
+T11,analysis,local,qwen2.5-14b-instruct,2,1.562,0.049,69.4,80.0,105.0,0.0,2,
+T11,analysis,cloud,nvidia/nemotron-3-ultra-550b-a55b:free,2,8.089,2.177,26.72,77.0,158.0,0.000213,2,
+T11,analysis,local,qwen2.5-14b-instruct,3,1.666,0.049,76.06,80.0,123.0,0.0,2,
+T11,analysis,cloud,nvidia/nemotron-3-ultra-550b-a55b:free,3,10.325,7.054,41.89,77.0,137.0,0.000187,2,
+T15,analysis,local,qwen2.5-14b-instruct,1,2.66,0.059,74.6,84.0,194.0,0.0,2,
+T15,analysis,cloud,nvidia/nemotron-3-ultra-550b-a55b:free,1,32.014,2.542,34.91,80.0,1029.0,0.001259,2,
+T15,analysis,local,qwen2.5-14b-instruct,2,2.571,0.047,73.68,84.0,186.0,0.0,2,
+T15,analysis,cloud,nvidia/nemotron-3-ultra-550b-a55b:free,2,71.169,4.295,13.34,80.0,892.0,0.001094,2,
+T15,analysis,local,qwen2.5-14b-instruct,3,7.648,0.041,72.56,84.0,552.0,0.0,2,
+T15,analysis,cloud,nvidia/nemotron-3-ultra-550b-a55b:free,3,,,,,,0.0,0,HTTP 429 (daily limit)
+T16,code,local,qwen2.5-14b-instruct,1,0.855,0.048,78.09,90.0,63.0,0.0,2,
+T16,code,cloud,nvidia/nemotron-3-ultra-550b-a55b:free,1,,,,,,0.0,0,HTTP 429 (daily limit)
+T16,code,local,qwen2.5-14b-instruct,2,0.521,0.038,82.76,90.0,40.0,0.0,2,
+T16,code,cloud,nvidia/nemotron-3-ultra-550b-a55b:free,2,,,,,,0.0,0,HTTP 429 (daily limit)
+T16,code,local,qwen2.5-14b-instruct,3,0.803,0.019,80.31,90.0,63.0,0.0,2,
+T16,code,cloud,nvidia/nemotron-3-ultra-550b-a55b:free,3,,,,,,0.0,0,HTTP 429 (daily limit)

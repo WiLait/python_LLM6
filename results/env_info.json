@@ -1,0 +1,22 @@
+{
+  "os": "Windows 11 (10.0.26300)",
+  "python": "3.14.3",
+  "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "cpu_cores_logical": 16,
+  "ram_total_gb": 31.11,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "vram_total_mb": 16303,
+  "local_base_url": "http://127.0.0.1:1234/v1",
+  "local_model": "qwen2.5-14b-instruct",
+  "cloud_base_url": "https://openrouter.ai/api/v1",
+  "cloud_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "price_input_1m_usd": 0.3,
+  "price_output_1m_usd": 1.2,
+  "libraries": {
+    "openai": "3.35.1",
+    "pandas": "3.0.6",
+    "psutil": "7.2.2"
+  },
+  "experiment_date": "2026-12-13 21:54:41",
+  "system_prompt": "Ты ассистент инженера информационной безопасности. Отвечай точно, кратко и строго в запрошенном формате."
+}
