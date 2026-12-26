@@ -1,0 +1,6 @@
+﻿task_type,n_tests,avg_latency_s,avg_out_tokens,capacity_1slot_req_per_min,assumption
+Классификация (T01–T05),5,0.080,2.8,750,1 последовательный слот llama-server без --parallel; 60 / avg_latency_s
+Извлечение полей JSON (T06–T10),5,0.588,38.6,102,1 последовательный слот llama-server без --parallel; 60 / avg_latency_s
+Аналитическое объяснение (T11–T15),5,2.761,202.4,22,1 последовательный слот llama-server без --parallel; 60 / avg_latency_s
+Генерация и аудит кода (T16–T20),5,4.115,298.0,15,1 последовательный слот llama-server без --parallel; 60 / avg_latency_s
+Весь смешанный набор (20 тестов),20,1.886,135.4,32,1 последовательный слот llama-server без --parallel; 60 / avg_latency_s
